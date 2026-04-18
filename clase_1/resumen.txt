@@ -1,0 +1,187 @@
+
+---
+
+Resumen:
+
+### Información General del Curso
+
+- Curso de 8 semanas de duración enfocado en la construcción de agentes inteligentes
+- Clases los viernes y domingos para la sección C
+- No habrá postergaciones por feriados o suspensiones
+- Las clases quedan grabadas y estarán disponibles en el NEO LMS
+- Se requiere usar computador en lugar de celular para las clases
+
+### Sistema de Evaluación
+
+- Examen parcial (9 de mayo aproximadamente): construcción de un agente de búsqueda durante 4-5 días
+- Examen final
+- Trabajo de investigación (peso 2): incluye trabajo final y tareas/controles de lectura
+- Las tareas y controles de lectura son individuales
+- El trabajo final es grupal
+
+### Requisitos para el Trabajo Final
+
+- Grupos de 4 estudiantes (se pueden aceptar 5, pero no 3 ni 6)
+- Los grupos deben ser idénticos para todos los cursos
+- Se recomienda formar grupos multidisciplinarios
+- El objetivo es demostrar destrezas para diseñar, construir y evaluar agentes inteligentes
+- Todo debe estar sustentado en artículos científicos (IEEE, ACM, Scopus, ScienceDirect)
+- Lenguaje recomendado: Python
+- **NO se permiten temas de Machine Learning, LLM o IA generativa en este curso**
+
+### Temas Disponibles para el Proyecto
+
+El proyecto debe abordar uno de los siguientes tipos de agentes: 
+
+- Agentes de búsqueda (ejemplo: resolver cubo de Rubik, problema de ruta más corta)
+- Agentes planificadores (ejemplo: torre de Hanoi, movimientos en almacén)
+- Agentes lógicos (sistemas expertos)
+- Redes semánticas
+- Representación ontológica de conocimiento
+
+### Entregables del Proyecto
+
+- El artefacto (código fuente del agente)
+- Documento siguiendo formato IEEE con:
+    - Título, resumen, palabras clave
+    - Introducción con referencias bibliográficas
+    - Diseño del agente (entradas, salidas, arquitectura)
+    - Medida de rendimiento/racionalidad
+    - Metodología y resultados
+    - Referencias (todas las figuras y tablas enumeradas y citadas)
+    - Redacción en tercera persona, estilo formal y académico
+- Exposiciones (avance el 10 de mayo, final el 7 de junio)
+- El diseño es más importante que el código mismo
+
+### Integridad Académica
+
+- No usar LLMs para elaborar documentos (el profesor detecta fácilmente cuando no es trabajo del estudiante)
+- Todas las fuentes deben estar referenciadas
+- No contratar ayuda externa
+- No falsificar información ni inventar datos
+- El plagio puede resultar en la pérdida del grado incluso años después de obtenerlo
+- Se usarán herramientas como Turnitin para detección de plagio
+
+### Conceptos Fundamentales Discutidos
+
+**Ontología vs. Epistemología:**  
+
+- Ontología: estudia la esencia y qué es el ser
+- Epistemología: rama de la filosofía que estudia el conocimiento teórico y su generación
+
+**Artefacto:**   
+
+- Producto que genera una persona en su profesión
+- En este curso: agente inteligente que los estudiantes construirán
+- Requiere objetivo claro previo (no se construye sin razón)
+
+**Agente Inteligente:**   
+
+- Programa de software con capacidad de ser autónomo
+- Toma decisiones sin intervención externa del creador
+- Tiene un fin/objetivo claramente establecido
+- Debe tener una medida de racionalidad (qué tan bueno es para lograr su objetivo)
+
+**Proceso de Desarrollo:**    
+
+- Los estudiantes serán arquitectos (diseñadores), ingenieros (constructores) y obreros (programadores)
+- Tres etapas: diseñar, construir y validar
+- Es un trabajo experimental e iterativo (no lineal como sistemas de información)
+
+**Conocimiento vs. Información vs. Dato:**   
+
+- Dato: tiene componente temporal, es una señal capturada por un sensor (vector o matriz)
+- Información: puede ser explícita o implícita, montada en la señal
+- Conocimiento: proceso/algoritmo que extrae información desde la señal, sirve para tomar decisiones
+- El conocimiento se aprende, no se memoriza
+
+**Problemas NP-Hard:**   
+
+- Problemas que la computadora no puede resolver en tiempo aceptable
+- Ejemplo: problema de ruta más corta con factorial de N posibilidades
+- Solución: uso de heurísticas (métodos prácticos, atajos mentales)
+- Heurística ávara/golosa: ir siempre a la casa más cercana (solución subóptima pero rápida)
+
+**Inteligencia Natural:**   
+
+- Capacidad de aprender, adaptarse al medio ambiente, resolver problemas, tomar decisiones y comunicarse
+- Fin último: sobrevivir y perpetuar la especie
+- Instinto: conocimiento pre-aprendido (no requiere aprendizaje)
+- Conciencia: autopercepción (saber qué es uno)
+- Percibe realidad a través de sentidos (más de 5), procesa en cerebro y actúa mediante músculos
+
+### Recursos y Herramientas
+
+**Libro de texto principal:**   
+
+- "Inteligencia Artificial: Un Enfoque Moderno" (AIMA) de Russell y Norvig
+- Cuarta edición (también disponible en español, segunda edición)
+- Usado por todos los programas de maestría en IA a nivel mundial
+- Enlace del libro será compartido por el profesor
+
+**Acceso a bases de datos bibliográficas:**   
+
+- CONCYTEC: acceso gratuito a revistas científicas
+- Usuario: DNI, se debe registrar en la plataforma
+- Science Direct disponible para búsqueda de papers
+- Alternativa: buscar papers directamente en Google si no hay acceso
+
+**Gestión de referencias:**   
+
+- Zotero (recomendado), Mendeley, Jabref, EndNote
+- Organizar papers por carpetas/directorios
+- Los papers deben tener DOI y provenir de fuentes confiables
+
+**Formato de documentos:**   
+
+- Estilo IEEE (no APA)
+- Doble columna
+- Todas las tablas y figuras enumeradas y citadas en el texto
+- Redacción en tercera persona, estilo formal
+
+### Próximas Actividades y Fechas Importantes
+
+- [ ]  Estudiantes deben unirse al grupo de WhatsApp del curso
+- [ ]  Estudiantes deben elegir un delegado o delegada de sección
+- [ ]  Estudiantes deben formar grupos de 4-5 personas
+- [ ]  Estudiantes deben registrarse en CONCYTEC para acceso a bases de datos
+- [ ]  Estudiantes deben leer Capítulo 1 del libro AIMA (36 páginas) antes del viernes 24 de abril
+- [ ]  Estudiantes deben preparar presentación de 5 minutos con 3 propuestas de temas para proyecto final, cada una con paper de sustento (viernes 24 de abril)
+- [ ]  Control de lectura sobre Capítulo 1 (viernes 24 de abril)
+- [ ]  Primera exposición de avance de proyecto (10 de mayo)
+- [ ]  Examen parcial: construcción de agente de búsqueda (9 de mayo, 4-5 días para completar)
+- [ ]  Exposición final del proyecto (7 de junio)
+- [ ]  Entrega de notas finales (12-13 de junio)
+
+### Contenido del Curso
+
+Temas a cubrir en las 8 semanas:  
+
+- Introducción a la IA
+- Agentes inteligentes
+- Agentes de búsqueda
+- Agentes lógicos (sistemas expertos)
+- Agentes planificadores
+- Representación del conocimiento (redes semánticas)
+- Introducción a estadística (si hay tiempo)
+- Machine Learning (si hay tiempo, no será parte del proyecto)
+
+### Metodología del Proyecto
+
+Pasos a seguir:   
+
+1. Identificar el problema (ir más atrás del objetivo del agente)
+2. Buscar bibliografía científica
+3. Diseñar el agente con referencias
+4. Preparar medida de racionalidad
+5. Construir el agente
+6. Probar y validar
+7. Reportar todos los elementos
+
+### Notas Importantes
+
+- El problema a resolver debe partir de un diagnóstico de una realidad concreta (no simulaciones abstractas)
+- El artefacto no es solo el código, incluye el diseño, la arquitectura y la evaluación
+- El foco está en el proceso de solución y el procedimiento, no solo en el código final
+- Las clases están siendo grabadas y estarán disponibles en NEO a partir del lunes
+- Ejemplo histórico mencionado: Deep Blue (computador de IBM que venció a Kasparov en ajedrez en los 90s)
